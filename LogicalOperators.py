@@ -6,3 +6,4 @@ d = "Jinson"
 #mathematical Operator
 
 print("Addition is :", a+b)
+print("Subtraction is :", a-b)
